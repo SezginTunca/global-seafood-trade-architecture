@@ -1,0 +1,30 @@
+{
+  "title": "Code & Figures Replication Package: Processing bottlenecks reshape geopolitical trade shocks and threaten aquatic food security",
+  "description": "Code and publication figures repository for 'Processing bottlenecks reshape geopolitical trade shocks and threaten aquatic food security' (One Earth, Cell Press). Contains data-processing, annual HS6 intra-industry trade, network intermediation, net-import exposure, and structural Poisson gravity econometrics scripts alongside publication figures (Graphical Abstract, Figures 1–6, and Figures S1–S10). No primary or derived datasets are distributed in this archive.",
+  "creators": [
+    {
+      "name": "Tunca, Sezgin",
+      "affiliation": "Department of Business and Sustainability, University of Southern Denmark, Campusvej 55, DK-5230 Odense M, Denmark",
+      "orcid": "0000-0001-6840-1466"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "aquatic food security",
+    "blue foods",
+    "fair seafood access",
+    "geopolitical sanctions",
+    "global value chains",
+    "processing bottlenecks",
+    "seafood traceability",
+    "structural gravity"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/SezginTunca/global-seafood-trade-architecture",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

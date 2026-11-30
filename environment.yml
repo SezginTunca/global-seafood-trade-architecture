@@ -1,0 +1,22 @@
+name: seafood_trade
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy>=1.24
+  - pandas>=2.0
+  - pyarrow>=12.0
+  - scipy>=1.10
+  - matplotlib>=3.7
+  - pillow>=10.0
+  - networkx>=3.0
+  - duckdb>=0.9
+  - geopandas>=0.14
+  - pyproj>=3.6
+  - shapely>=2.0
+  - openpyxl>=3.1
+  - pytest>=7.4
+  - pip
+  - pip:
+      - pyfixest>=0.13.0

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or replication package in your research, please cite it as below."
+title: "Replication Package: Processing bottlenecks reshape geopolitical trade shocks and threaten aquatic food security"
+authors:
+  - family-names: "Tunca"
+    given-names: "Sezgin"
+    orcid: "https://orcid.org/0000-0001-6840-1466"
+    affiliation: "Department of Business and Sustainability, University of Southern Denmark, Campusvej 55, DK-5230 Odense M, Denmark"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: "MIT"
+repository-code: "https://github.com/SezginTunca/global-seafood-trade-architecture"
+keywords:
+  - "aquatic food security"
+  - "blue foods"
+  - "fair seafood access"
+  - "geopolitical sanctions"
+  - "global value chains"
+  - "processing bottlenecks"
+  - "seafood traceability"
+  - "structural gravity"
